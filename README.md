@@ -76,3 +76,16 @@ My name is Kauan Cesar. I’m 18 years old and I’m from Campina Grande in the 
   <img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/10049.gif" alt="Mega Tyranitar" width="96" 
     />
 <p/>
+
+
+
+<p align="center">
+    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/10034.gif" alt="Shiny Mega Charizard X" width="96" 
+    />
+    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/10079.gif" alt="Shiny Mega Rayquaza" width="96" 
+    />
+    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/376.gif" alt="Metagross" width="96" 
+    />
+    <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/10049.gif" alt="Mega Tyranitar" width="96" 
+    />
+</p>

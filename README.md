@@ -1,16 +1,81 @@
-## Hi there 👋
+# 👨🏻‍💻 Kauan Cesar
 
-<!--
-**KauanCesar2008/KauanCesar2008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+***`Back-end developer`***
 
-Here are some ideas to get you started:
+My name is Kauan Cesar. I’m 18 years old and I’m from Campina Grande in the state of Paraíba. I’m a student of computer science  at the State University of Paraíba (UEPB). I’m very interested in the field of Information Technology (IT) and its contemporary advancements. I am focused on continuing my studies and developing my technical skills in the field of back-end development, with the goal of one day becoming either a software engineer or a software architect—always studying, persevering, and staying consistent.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+   <p align="left">
+      <a href="https://www.instagram.com/okauan_10__/">
+         <img alt="Instagram: @okauan_10__" src="https://img.shields.io/badge/Instagram-%40okauan_10__-833AB4?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+      <a href="https://x.com/KauanCesar28">
+        <img alt="Follow me on X" title="follow me on X"
+         src="https://shields.io/badge/X-%40kauancesar28-000000?style=for-the-badge&logo=X&logocolor=white" />
+   </p>
+
+
+---
+
+### ☕ Linguagens e tecnologias
+
+
+<img 
+    align="left"
+    alt="PYTHON"
+    title="PYTHON"
+    width="50px"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
+/>
+<img
+    align="left"
+    alt="JAVA"
+    title="JAVA"
+    width="50px"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" 
+/>
+<img
+    align="left"
+    alt="GIT"
+    title="GIT"
+    width="50px"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
+
+<br/>
+<br/>
+<br/>
+
+### 📊 Estatisticas
+
+<img
+    align="left"
+    alt="GitHub stats"
+    height="200"
+    style="padding-right: 10px;"
+    src="https://github-readme-stats-fast.vercel.app/api?username=kauancesar&theme=shadow_blue&include_all_commits&show_icons=true&locale=pt-br"
+/>
+
+<img
+    align="right"
+        alt="GitHub stats"
+        height="200"
+        src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=kauancesar&theme=shadow_blue&layout=compact&custom_title=Tecnologias&langs_count=7"
+/>
+
+<br clear="both"/>
+
+---   
+        
+### Decoration
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/10034.gif" alt="Shiny Mega Charizard X" width="96" 
+    />
+  
+  <img src="https://https://cdn.jsdelivr.net/gh/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/shiny/10079.gif" alt="Shiny Mega Rayquaza" width="96" 
+    />
+    
+  <img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/376.gif" alt="Metagross" width="96" 
+    />
+    
+  <img src="https://cdn.jsdelivr.net/gh/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/10049.gif" alt="Mega Tyranitar" width="96" 
+    />
+<p/>

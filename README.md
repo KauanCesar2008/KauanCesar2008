@@ -93,7 +93,14 @@ My name is Kauan Cesar. I’m 18 years old and I’m from Campina Grande in the 
 
 <br clear="both"/>
 
----   
+---
+
+<p align="center">
+    <img width="550"
+    src="gif_and_imagens/uraharaespada.jpg"/>
+</p>
+
+---
         
 ### Decoration
 

@@ -2,6 +2,11 @@
 
 ***`Back-end developer`***
 
+<p align="center">
+    <img src="gif_and_imagens/BannerUrahara.gif"/>
+</p>
+</h3>
+
 My name is Kauan Cesar. I’m 18 years old and I’m from Campina Grande in the state of Paraíba. I’m a student of computer science  at the State University of Paraíba (UEPB). I’m very interested in the field of Information Technology (IT) and its contemporary advancements. I am focused on continuing my studies and developing my technical skills in the field of back-end development, with the goal of one day becoming either a software engineer or a software architect—always studying, persevering, and staying consistent.
 
    <p align="left">

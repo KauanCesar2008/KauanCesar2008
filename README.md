@@ -7,7 +7,11 @@
 </p>
 </h3>
 
+<img align="right" width="220" src="gif_and_imagens/uraharasemchapeu1.jpg" alt="Portrait of Kisuke Urahara from Bleach without his hat." >
+
 My name is Kauan Cesar. I’m 18 years old and I’m from Campina Grande in the state of Paraíba. I’m a student of computer science  at the State University of Paraíba (UEPB). I’m very interested in the field of Information Technology (IT) and its contemporary advancements. I am focused on continuing my studies and developing my technical skills in the field of back-end development, with the goal of one day becoming either a software engineer or a software architect—always studying, persevering, and staying consistent.
+
+<br clear="right"/>
 
    <p align="left">
       <a href="https://www.instagram.com/okauan_10__/">
@@ -44,6 +48,27 @@ My name is Kauan Cesar. I’m 18 years old and I’m from Campina Grande in the 
     width="50px"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
 />
+<img
+    align="left"
+    alt="HTML5 markup language logo"
+    title="HTML5"
+    width="50px"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+/>
+<img
+    align="left"
+    alt="Linux operating system logo"
+    title="LINUX"
+    width="50px"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"
+/>
+<img
+    align="left"
+    alt="Ubuntu operanting system logo"
+    title="UBUNTU"
+    width="50px"
+    src="https://cdn.simpleicons.org/ubuntu/E95420"
+/>
 
 <br/>
 <br/>
@@ -56,14 +81,14 @@ My name is Kauan Cesar. I’m 18 years old and I’m from Campina Grande in the 
     alt="GitHub stats"
     height="200"
     style="padding-right: 10px;"
-    src="https://github-readme-stats-fast.vercel.app/api?username=KauanCesar2008&theme=shadow_blue&include_all_commits&show_icons=true&locale=pt-br"
+    src="https://github-readme-stats-fast.vercel.app/api?username=KauanCesar2008&theme=graywhite&include_all_commits&show_icons=true&locale=pt-br"
 />
 
 <img
     align="right"
         alt="GitHub stats"
         height="200"
-        src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=KauanCesar2008&theme=shadow_blue&layout=compact&custom_title=Tecnologias&langs_count=7"
+        src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=KauanCesar2008&theme=graywhite&layout=compact&custom_title=Tecnologias&langs_count=7"
 />
 
 <br clear="both"/>

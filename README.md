@@ -100,6 +100,12 @@ My name is Kauan Cesar. I’m 18 years old and I’m from Campina Grande in the 
     src="gif_and_imagens/uraharaespada.jpg"/>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KauanCesar2008/KauanCesar2008/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KauanCesar2008/KauanCesar2008/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/KauanCesar2008/KauanCesar2008/output/pacman-contribution-graph.svg">
+</picture>
+
 ---
         
 ### Decoration

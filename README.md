@@ -3,7 +3,7 @@
 ***`Back-end developer`***
 
 <p align="center">
-    <img src="gif_and_imagens/BannerUrahara.gif"/>
+    <img"gif_and_imagens/Urahara_Novo_Readme.gif"/>
 </p>
 </h3>
 

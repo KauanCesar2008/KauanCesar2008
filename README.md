@@ -106,7 +106,7 @@ My name is Kauan Cesar. I’m 18 years old and I’m from Campina Grande in the 
     alt="GitHub stats"
     height="200"
     style="padding-right: 10px;"
-    src="https://github-readme-stats-fast.vercel.app/api?username=KauanCesar2008&theme=graywhite&include_all_commits&show_icons=true&locale=pt-br"
+    src="https://github-readme-stats-fast.vercel.app/api?username=KauanCesar2008&theme=graywhite&include_all_commits=true&show_icons=true&locale=pt-br&"
 />
 
 <img

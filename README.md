@@ -17,10 +17,12 @@ My name is Kauan Cesar. I’m 18 years old and I’m from Campina Grande in the 
 
    <p align="left">
       <a href="https://www.instagram.com/okauan_10__/">
-         <img alt="Instagram: @okauan_10__" src="https://img.shields.io/badge/Instagram-%40okauan_10__-833AB4?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+         <img alt="Instagram: @okauan_10__" src="https://img.shields.io/badge/Instagram-833AB4?style=for-the-badge&logo=instagram&logoColor=white"/></a>
       <a href="https://x.com/KauanCesar28">
-        <img alt="Follow me on X" title="follow me on X"
-         src="https://shields.io/badge/X-%40kauancesar28-000000?style=for-the-badge&logo=X&logocolor=white" />
+        <img alt="X: @KauanCesar28" src="https://shields.io/badge/X-000000?style=for-the-badge&logo=X&logocolor=white" />
+      <a href="https://www.linkedin.com/in/kauan-c%C3%A9sar-0a8611457/">
+  <img alt="LinkedIn: SEU_PERFIL_LINKEDIN" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logo=linkedin&logoColor=white"/>
+      </a
    </p>
 
 
@@ -35,6 +37,13 @@ My name is Kauan Cesar. I’m 18 years old and I’m from Campina Grande in the 
     title="PYTHON"
     width="50px"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
+/>
+<img
+    align="left"
+    alt="Flask web framework logo"
+    title="FLASK"
+    width="50px"
+    src="https://skillicons.dev/icons?i=flask"
 />
 <img
     align="left"
@@ -56,6 +65,20 @@ My name is Kauan Cesar. I’m 18 years old and I’m from Campina Grande in the 
     title="HTML5"
     width="50px"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+/>
+<img
+    align="left"
+    alt="CSS3 styling language logo"
+    title="CSS3"
+    width="50px"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+/>
+<img
+    align="left"
+    alt="JavaScript programming language logo"
+    title="JAVASCRIPT"
+    width="50px"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
 />
 <img
     align="left"

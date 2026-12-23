@@ -11,7 +11,7 @@
 
 <img align="right" width="220" src="gif_and_imagens/uraharasemchapeu1.jpg" alt="Portrait of Kisuke Urahara from Bleach without his hat." >
 
-My name is Kauan Cesar. I’m 18 years old and I’m from Campina Grande in the state of Paraíba. I’m a student of computer science  at the State University of Paraíba (UEPB). I’m very interested in the field of Information Technology (IT) and its contemporary advancements. I am focused on continuing my studies and developing my technical skills in the field of back-end development, with the goal of one day becoming either a software engineer or a software architect—always studying, persevering, and staying consistent.
+My name is Kauan Cesar. I’m 18 years old and I’m from Campina Grande in the state of Paraíba. I’m a student of computer science  at the State University of Paraíba (UEPB). I’m very interested in the field of Information Technology (IT) and its contemporary advancements. I am focused on continuing my studies and developing my technical skills in the field of back-end development, with the goal of one day becoming either a software architect or a Application Security Architect —always studying, persevering, and staying consistent.
 
 <br clear="right"/>
 
